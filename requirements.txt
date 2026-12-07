@@ -1,0 +1,7 @@
+fastapi==0.115.6
+starlette==0.41.3
+uvicorn[standard]
+requests
+gradio==4.44.1
+pydantic==2.10.6
+huggingface-hub==0.22.2
